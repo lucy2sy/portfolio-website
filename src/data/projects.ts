@@ -14,7 +14,7 @@ export const projects: {
   {
     id: 'roomie-receipts',
     title: 'Roomie Receipts',
-    lines: ['Cent-accurate splits', 'Data locked without logins', 'Lighthouse 88 → 100'],
+    lines: ['Cent-accurate splits', 'Data locked without logins', 'Accessibility score 88 → 100'],
     cta: 'Read the case study ↗',
     href: '/work/roomie-receipts',
     placeholder: '[Roomie Receipts v2]',
@@ -25,12 +25,12 @@ export const projects: {
   {
     id: 'pathfinder',
     title: 'UofT Pathfinder',
-    lines: ['Node-based course tree', 'Six course states', 'In progress, team lead'],
+    lines: ['Mentor matching flow', 'Sidebar navigation + footer', 'In progress, UI/UX lead'],
     cta: 'See the process ↗',
     href: '/work#pathfinder',
-    placeholder: '[Pathfinder course tree]',
+    placeholder: '[Pathfinder mentor matching]',
     image: '/images/pathfinder.png',
-    alt: 'UofT Pathfinder course tree prototype',
+    alt: 'UofT Pathfinder mentor matching screen with a sidebar, search filters and mentor cards',
     tone: 'cocoa',
   },
   {

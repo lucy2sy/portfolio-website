@@ -21,23 +21,24 @@ const sections = [
     label: 'Projects',
     entries: [
       {
-        title: 'UofT Pathfinder',
-        date: 'May 2026 – present',
-        sub: 'UI/UX Lead & Frontend Developer',
-        bullets: [
-          'Led the interactive prototype and node-based Course Tree UI in Figma with 2 peer designers to make prerequisites and degree requirements clear.',
-          'Mapped 20+ prerequisite paths and a 6-state course status system (Completed, In Progress, Planned, Available, Locked, Excluded).',
-          'Built the authentication and onboarding flow with Supabase Auth; designed a mentoring flow that hides contact info until a request is accepted.',
-        ],
-      },
-      {
         title: 'Roomie Receipts',
         date: 'Nov 2025 – Nov 2026',
         sub: 'UI/UX Designer & Frontend Developer',
         bullets: [
-          'Designed and shipped a no-login bill-splitting web app in React (Vite) on Cloudflare Pages that roommates used to split real groceries, furniture and trips.',
-          'Audited v1 against WCAG 2.2 and redesigned it: new type system, AA contrast (e.g. 1.8:1 to 9.9:1) and mobile layouts, raising Lighthouse accessibility from 88–96 to 100.',
-          'Fixed money-accuracy bugs with integer-cent math, a visible leftover-cent choice and server-side sum checks; secured data with Supabase Row Level Security.',
+          'Lived in a rented house with 3 roommates, where shared purchases piled up and working out who owed whom became a hassle. Built a web app we used for real groceries, furniture and trips. (React, Cloudflare Pages)',
+          'A roommate found v1 hard to use on a phone, so reworked the mobile view before launch. A year later, with more experience, rebuilt the mobile layouts and ran a WCAG 2.2 audit: text that had 1.8:1 contrast now has 9.9:1, and Lighthouse accessibility went from 88–96 to 100 on every screen.',
+          'Roommates also wanted to keep past receipts. Added saved receipts without requiring a login, and protected shared ones with Supabase Row Level Security.',
+          'Found that v1 lost cents and never saved totals. Rebuilt the math in whole cents and made the leftover cent a visible choice, so every split adds up.',
+        ],
+      },
+      {
+        title: 'UofT Pathfinder',
+        date: 'May 2026 – present',
+        sub: 'UI/UX Lead & Frontend Developer',
+        bullets: [
+          "Lead UI/UX with 2 peer designers. Redesigned the app's navigation as a sidebar, along with the footer.",
+          'Designed the mentor matching flow in Figma, from browsing mentors to sending a request. Contact info stays hidden until the other person accepts.',
+          'Built sign-in and onboarding with Supabase Auth, using Claude for parts of the code.',
         ],
       },
     ],
@@ -50,9 +51,10 @@ const sections = [
         date: 'May 2025 – present',
         sub: 'Association of Korean-Canadian Scientists and Engineers · Product Development Co-Director (Apr 2026 – present), Programming Executive (May 2025 – Apr 2026)',
         bullets: [
-          'Co-direct 5 developers and designers building UofT Pathfinder, running bi-weekly sprints and setting product roadmaps from MVP to release.',
-          'Designed a scalable Figma design system with reusable components and tokens to smooth handoff from mockups to frontend code.',
-          'Built and deployed the chapter website in Next.js and Tailwind CSS, and connected Supabase and the Google Calendar API to automate event scheduling.',
+          'Run two-week sprints with 5 developers and designers on Pathfinder and set its MVP-to-release roadmap.',
+          "Made the team's Figma design system, with shared components and tokens for handing designs off to code.",
+          'Built and launched the chapter website in Next.js and Tailwind CSS.',
+          'Connected event scheduling to the Google Calendar API and Supabase, which saves the executive team hours of manual updates.',
         ],
       },
     ],
@@ -60,10 +62,10 @@ const sections = [
 ];
 
 const skills = [
-  ['Design & Research', ['Figma', 'Adobe CC', 'Prototyping', 'Design Systems', 'Usability Testing', 'WCAG 2.2 Audits']],
+  ['Design & Research', ['Figma', 'Adobe CC', 'Prototyping', 'Design Systems', 'WCAG 2.2 Audits']],
   ['Frontend', ['React (Vite)', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Supabase (Postgres, RLS)', 'Git', 'HTML/CSS']],
-  ['AI-assisted workflow', ['Claude', 'Gemini', 'AI-assisted prototyping & debugging']],
-  ['Data & Domain', ['Financial UX', 'Behavioral Economics', 'Data Visualization', 'Quantitative Analysis (R, Python)']],
+  ['AI Tools', ['Claude', 'Gemini (prototyping and debugging)']],
+  ['Data & Economics', ['Data Visualization', 'Quantitative Analysis (R, Python)', 'Micro and Macroeconomics']],
 ] as const;
 ---
 
